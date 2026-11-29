@@ -1,6 +1,6 @@
 # HO-SC-8W for Home Assistant
 
-> Beta candidate: **1.1.2-beta005** / UI **1.1.5-beta005**. Current NikaS header, compact independent connection/freshness icons, and controller artwork on the right. Publication and acceptance in Home Assistant are separate steps.
+> Beta candidate: **1.1.2-beta006** / UI **1.1.5-beta005**. Current NikaS header, compact independent connection/freshness icons, and controller artwork on the right. Publication and acceptance in Home Assistant are separate steps.
 
 <p align="center">
   <img src="custom_components/nikas_ho_sc_8w/brand/icon.png" width="128" height="128" alt="HO-SC-8W Irrigation icon">

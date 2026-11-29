@@ -1,3 +1,7 @@
+## 1.1.2-beta006 / UI 1.1.5-beta005 — 2026-11-29
+
+- Update the Home Assistant Marketplace icon for light and dark themes.
+
 ## 1.1.2-beta005 / UI 1.1.5-beta005 — 2026-11-19
 
 - Adopt the current NikaS header: complete UI / installed integration versions, canonical geometry, light/dark refresh surfaces and preserved request feedback.
