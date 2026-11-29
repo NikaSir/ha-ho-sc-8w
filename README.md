@@ -1,6 +1,6 @@
 # HO-SC-8W for Home Assistant
 
-> Beta candidate: **1.1.2-beta006** / UI **1.1.5-beta005**. Current NikaS header, compact independent connection/freshness icons, and controller artwork on the right. Publication and acceptance in Home Assistant are separate steps.
+> Beta candidate: **1.1.2-beta006** / UI **1.1.5-beta006**. Current NikaS header, compact independent connection/freshness icons, and controller artwork on the right. Publication and acceptance in Home Assistant are separate steps.
 
 <p align="center">
   <img src="custom_components/nikas_ho_sc_8w/brand/icon.png" width="128" height="128" alt="HO-SC-8W Irrigation icon">
@@ -10,7 +10,7 @@ Custom Home Assistant integration for the **INKBIRD / HiOazo HO-SC-8W** irrigati
 
 ## Status
 
-The header shows `UI v1.1.5-beta005 / <installed integration version>` on one line. The installed version comes from Home Assistant's integration metadata; missing metadata is shown as `—`. The refresh arrow is black on white in the light theme and white on a neutral dark surface in the dark theme, with existing busy/success/error feedback.
+The header shows `UI v1.1.5-beta006 / <installed integration version>` on one line. The installed version comes from Home Assistant's integration metadata; missing metadata is shown as `—`. The refresh arrow is black on white in the light theme and white on a neutral dark surface in the dark theme, with existing busy/success/error feedback.
 
 The System card uses compact connection and freshness icons beside `HO-SC-8W`, with the controller image on the right. Connection uses confirmed transport/online evidence; freshness uses the integration's explicit online/failure flags, independently of HA's connection. Missing quality evidence stays unknown. Text explanations remain in Diagnostics.
 
@@ -68,7 +68,7 @@ Stable route:
 
 Sidebar title: **Автополив**
 Primary UX target: **iPhone Pro Max · portrait · one-handed use**.  
-Current panel version: **1.1.5-beta005**.
+Current panel version: **1.1.5-beta006**.
 
 The panel follows **NikaS Specialized Panel UI Standard v2.2** and **NikaS Panel Navigation Contract v1.2**:
 
@@ -170,7 +170,7 @@ The production panel follows the mandatory NikaS specialized-panel frontend deli
 ```text
 Home Assistant
       ↓
-/nikas-ho-sc-8w/irrigation-panel.js?v=1.1.5-beta005
+/nikas-ho-sc-8w/irrigation-panel.js?v=1.1.5-beta006
       ↓
 <nikas-ho-sc-8w-panel>
 ```

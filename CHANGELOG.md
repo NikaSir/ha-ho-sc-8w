@@ -1,4 +1,4 @@
-## 1.1.2-beta006 / UI 1.1.5-beta005 — 2026-11-29
+## 1.1.2-beta006 / UI 1.1.5-beta006 — 2026-11-29
 
 - Update the Home Assistant Marketplace icon for light and dark themes.
 
