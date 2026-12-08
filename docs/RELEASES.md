@@ -45,6 +45,11 @@ Before merging a publication change to `main`:
 8. The panel is checked after a full Home Assistant restart and from a cold client/cache.
 9. Local access and Home Assistant Cloud / Nabu Casa loading are both verified before production promotion.
 
+## Current HACS versions
+
+- Stable release: [`1.1.1`](https://github.com/NikaSir/ha-ho-sc-8w/releases/tag/1.1.1).
+- Published prerelease: [`1.1.2-beta006`](https://github.com/NikaSir/ha-ho-sc-8w/releases/tag/1.1.2-beta006) (UI `1.1.5-beta006`). The tag and integration manifest match at [`67c1783`](https://github.com/NikaSir/ha-ho-sc-8w/commit/67c178322cae9d3d01e7fa671a5343a71b49fe24). [Repository checks](https://github.com/NikaSir/ha-ho-sc-8w/actions/runs/46301996749), including HACS and Hassfest, passed on this commit. Installation and device acceptance are tracked separately.
+
 ## Verified beta delivery snapshot — 2026-09-14
 
 - Published GitHub prerelease: [`1.1.2-b1`](https://github.com/NikaSir/ha-ho-sc-8w/releases/tag/1.1.2-b1).
@@ -57,7 +62,7 @@ Before merging a publication change to `main`:
 ## Beta acceptance in Home Assistant
 
 1. Open this custom Integration repository in HACS and enable beta/prerelease versions in its version selection.
-2. Confirm the selected version is `1.1.2-b1`, install it, and restart Home Assistant as required.
+2. Select the prerelease listed under [Current HACS versions](#current-hacs-versions), install it, and restart Home Assistant as required.
 3. Confirm the loaded integration version and panel UI version against the selected release; reopen the panel from a cold client/cache.
 4. Verify the fixed header and bottom menu, device selectors, black Refresh button and completion feedback, scrolling, pinch zoom and reset. Verify telemetry updates without a full panel redraw.
 5. Record the installed version, Home Assistant/HACS versions, device/client, checks performed and any errors. Do not mark acceptance complete without this evidence.

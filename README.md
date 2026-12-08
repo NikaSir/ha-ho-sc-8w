@@ -1,6 +1,6 @@
 # HO-SC-8W for Home Assistant
 
-> Beta candidate: **1.1.2-beta006** / UI **1.1.5-beta006**. Current NikaS header, compact independent connection/freshness icons, and controller artwork on the right. Publication and acceptance in Home Assistant are separate steps.
+> Published prerelease: [**1.1.2-beta006**](https://github.com/NikaSir/ha-ho-sc-8w/releases/tag/1.1.2-beta006) / UI **1.1.5-beta006**. Current NikaS header, compact independent connection/freshness icons, and controller artwork on the right. Installation and device acceptance are tracked separately.
 
 <p align="center">
   <img src="custom_components/nikas_ho_sc_8w/brand/icon.png" width="128" height="128" alt="HO-SC-8W Irrigation icon">
@@ -49,6 +49,11 @@ UI **0.7.07** / integration **1.0.0-b006.28** enabled **Odd/Even days** in the n
 Add this repository as a custom **Integration** repository in HACS:
 
 `NikaSir/ha-ho-sc-8w`
+
+Choose the published version in HACS:
+
+- Stable channel: [`1.1.1`](https://github.com/NikaSir/ha-ho-sc-8w/releases/tag/1.1.1).
+- Beta channel: enable prerelease versions and select [`1.1.2-beta006`](https://github.com/NikaSir/ha-ho-sc-8w/releases/tag/1.1.2-beta006). Follow the [beta acceptance steps](docs/RELEASES.md#beta-acceptance-in-home-assistant) to verify the installed integration and panel versions.
 
 HACS installs:
 
@@ -177,7 +182,7 @@ Home Assistant
 
 `irrigation-panel.js` is the only project-owned JavaScript bundle required at runtime. It does not import previous UI versions. Raster illustrations are separate optimized files under `frontend/assets/`, are served by the integration itself, and use independent query-string cache busting. The bundle contains no Base64 images and does not fetch image assets from external servers.
 
-This build uses a stable production filename plus query-string cache busting. Correct panel loading must not depend on a warm browser cache. Normal publication is through `main` and HACS; GitHub Releases are not used.
+This build uses a stable production filename plus query-string cache busting. Correct panel loading must not depend on a warm browser cache. `main` is the canonical source branch. HACS delivery uses [published GitHub releases](docs/RELEASES.md).
 
 ## Safety boundary
 
